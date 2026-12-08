@@ -42,3 +42,14 @@ app-example
 /ios
 /android
 config.bat
+
+# secrets and env files
+.env
+.env.*
+!.env.example
+keys.env
+*.env
+
+# backend build output
+logistica-backend/dist/
+logistica-backend/.data/
