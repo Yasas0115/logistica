@@ -44,8 +44,6 @@ app-example
 config.bat
 
 # secrets and env files
-.env
-.env.*
 !.env.example
 keys.env
 *.env
@@ -53,3 +51,6 @@ keys.env
 # backend build output
 logistica-backend/dist/
 logistica-backend/.data/
+
+# web console build output
+logistica-web/dist/
