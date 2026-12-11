@@ -44,6 +44,8 @@ app-example
 config.bat
 
 # secrets and env files
+.env
+.env.*
 !.env.example
 keys.env
 *.env
